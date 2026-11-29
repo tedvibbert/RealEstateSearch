@@ -5884,5 +5884,32 @@
     "sqft": 2025,
     "url": "https://www.bexrealty.com/FL/Venice/12675-richezza-drive/home/MFRA4673630",
     "first_seen": "2026-11-28"
+  },
+  {
+    "address": "1129 Edinburgh Street, North Port, FL 34288",
+    "price": 490000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1851,
+    "url": "https://www.raveis.com/prop/O6378516/1129-edinburgh-street-north-port-fl-34288",
+    "first_seen": "2026-11-29"
+  },
+  {
+    "address": "2722 Nanette Lane, North Port, FL 34286",
+    "price": 344400,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1721,
+    "url": "https://www.newhomesource.com/basicdetail/4053679",
+    "first_seen": "2026-11-29"
+  },
+  {
+    "address": "4323 La France Avenue, North Port, FL 34286",
+    "price": 415000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1694,
+    "url": "https://www.newhomesource.com/basicdetail/3878449",
+    "first_seen": "2026-11-29"
   }
 ]
