@@ -5929,5 +5929,32 @@
     "sqft": 2062,
     "url": "https://www.raveis.com/prop/A4696186/3041-nocturne-road-venice-fl-34293",
     "first_seen": "2026-11-30"
+  },
+  {
+    "address": "20 Bayhead Ln, Osprey, FL 34229",
+    "price": 1575000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3486,
+    "url": "https://www.raveis.com/eprop/A4674649/20-bayhead-lane-osprey-fl-34229",
+    "first_seen": "2026-11-30"
+  },
+  {
+    "address": "3283 Sikeston Ave, North Port, FL 34286",
+    "price": 454900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2235,
+    "url": "https://www.floridaneighborhoodrealty.com/property/C7528123/",
+    "first_seen": "2026-11-30"
+  },
+  {
+    "address": "5660 Blue Reef Place, Nokomis, FL 34275",
+    "price": 670000,
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2624,
+    "url": "https://www.bexrealty.com/FL/Nokomis/5660-blue-reef-place/home/MFRC7518290",
+    "first_seen": "2026-11-30"
   }
 ]
