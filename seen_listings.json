@@ -5911,5 +5911,23 @@
     "sqft": 1694,
     "url": "https://www.newhomesource.com/basicdetail/3878449",
     "first_seen": "2026-11-29"
+  },
+  {
+    "address": "5868 Denison Dr, Venice, FL 34293",
+    "price": 675000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2329,
+    "url": "https://www.raveis.com/prop/N6143870/5868-denison-drive-venice-fl-34293",
+    "first_seen": "2026-11-30"
+  },
+  {
+    "address": "3041 Nocturne Rd, Venice, FL 34293",
+    "price": 515000,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2062,
+    "url": "https://www.raveis.com/prop/A4696186/3041-nocturne-road-venice-fl-34293",
+    "first_seen": "2026-11-30"
   }
 ]
