@@ -5956,5 +5956,14 @@
     "sqft": 2624,
     "url": "https://www.bexrealty.com/FL/Nokomis/5660-blue-reef-place/home/MFRC7518290",
     "first_seen": "2026-11-30"
+  },
+  {
+    "address": "745 Fordingbridge Way, Osprey, FL 34229",
+    "price": 640000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1893,
+    "url": "https://www.compass.com/homedetails/745-Fordingbridge-Way-Osprey-FL-34229/OX1VE_pid",
+    "first_seen": "2026-12-01"
   }
 ]
