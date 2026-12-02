@@ -5965,5 +5965,14 @@
     "sqft": 1893,
     "url": "https://www.compass.com/homedetails/745-Fordingbridge-Way-Osprey-FL-34229/OX1VE_pid",
     "first_seen": "2026-12-01"
+  },
+  {
+    "address": "6397 Filbert St, North Port, FL 34288",
+    "price": 324900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1560,
+    "url": "https://www.raveis.com/property/flyer/21112595",
+    "first_seen": "2026-12-02"
   }
 ]
