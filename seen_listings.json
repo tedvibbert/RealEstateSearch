@@ -5974,5 +5974,32 @@
     "sqft": 1560,
     "url": "https://www.raveis.com/property/flyer/21112595",
     "first_seen": "2026-12-02"
+  },
+  {
+    "address": "4184 Nahkoda Ave, North Port, FL 34286",
+    "price": 379000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2138,
+    "url": "https://www.zillow.com/homedetails/4184-Nahkoda-Ave-North-Port-FL-34286/99855556_zpid/",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "address": "4495 Eldron Ave, North Port, FL 34286",
+    "price": 334900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1800,
+    "url": "https://rockethomes.com/homes/4495-eldron-ave-n-port-fl-34286",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "address": "2245 Sonoma Dr E, Nokomis, FL 34275",
+    "price": 769000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2052,
+    "url": "https://www.nestseekers.com/5862585/2245-sonoma-dr-e-beautifully-renovated-pool-home-with-tranquil",
+    "first_seen": "2026-12-03"
   }
 ]
