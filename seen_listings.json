@@ -6220,5 +6220,42 @@
     "url": "https://www.raveis.com/property/flyer/20135445",
     "note": "Duplex, built 2020",
     "first_seen": "2026-12-03"
+  },
+  {
+    "address": "3880 Pinstar Ter, North Port, FL 34287",
+    "price": 449900,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 2494,
+    "url": "https://www.zillow.com/homedetails/3880-Pinstar-Ter-North-Port-FL-34287/47597195_zpid/",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "address": "4993 Brittain Way, North Port, FL 34287",
+    "price": 349900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2035,
+    "url": "https://www.coldwellbankerhomes.com/fl/north-port/4993-brittain-way/pid_72755182/",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "address": "3476 Brewster Rd, North Port, FL 34288",
+    "price": 359000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2141,
+    "url": "https://www.coldwellbankerhomes.com/fl/north-port/3476-brewster-rd/pid_71739448/",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "address": "13634 Vancanza Dr, Venice, FL 34293",
+    "price": 595900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2292,
+    "url": "https://www.zillow.com/homedetails/13634-Vancanza-Dr-Venice-FL-34293/250947437_zpid/",
+    "note": "Status uncertain - FSBO listing shows active, but another source indicates a sale may have closed earlier in 2026. Verify before pursuing.",
+    "first_seen": "2026-12-04"
   }
 ]
