@@ -6257,5 +6257,25 @@
     "url": "https://www.zillow.com/homedetails/13634-Vancanza-Dr-Venice-FL-34293/250947437_zpid/",
     "note": "Status uncertain - FSBO listing shows active, but another source indicates a sale may have closed earlier in 2026. Verify before pursuing.",
     "first_seen": "2026-12-04"
+  },
+  {
+    "address": "2866 Coldwater Ln, North Port, FL 34286",
+    "price": 444900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2148,
+    "url": "https://www.exprealty.com/north-port-fl-real-estate/2866-coldwater-ln",
+    "note": "MLS N6143483. 34286 is central North Port; drive time to school is uncertain, possibly slightly over 20 min.",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "address": "12209 Cotorro Avenue, North Port, FL 34287",
+    "price": 499000,
+    "beds": 5,
+    "baths": 4,
+    "sqft": null,
+    "url": "https://www.raveis.com/property/flyer/20995840",
+    "note": "MLS N6141210, Warm Mineral Springs area. On market a long time (listed 2025-10-30, price cut Feb 2026) - verify still active. Drive time to school uncertain, near 20 min.",
+    "first_seen": "2026-12-04"
   }
 ]
