@@ -6322,5 +6322,14 @@
     "sqft": null,
     "url": "https://raveis.com/eprop/C7488651/7890-sontag-avenue-north-port-fl-34291",
     "first_seen": "2026-12-05"
+  },
+  {
+    "address": "620 Nasturtium Ct, Nokomis, FL 34275",
+    "price": 585000,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2333,
+    "url": "https://www.bexrealty.com/FL/Nokomis/620-nasturtium-court/home/MFRA4651556",
+    "first_seen": "2026-12-05"
   }
 ]
