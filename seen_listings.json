@@ -6277,5 +6277,50 @@
     "url": "https://www.raveis.com/property/flyer/20995840",
     "note": "MLS N6141210, Warm Mineral Springs area. On market a long time (listed 2025-10-30, price cut Feb 2026) - verify still active. Drive time to school uncertain, near 20 min.",
     "first_seen": "2026-12-04"
+  },
+  {
+    "address": "294 Holly Bank Avenue, Nokomis, FL 34275",
+    "price": 685900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2713,
+    "url": "https://century21cariotirealestate.com/fl/nokomis/magnolia-bay/294-holly-bank-avenue/tb8513192/",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "address": "15537 Foxtail Lane, Nokomis, FL 34275",
+    "price": 667000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2394,
+    "url": "https://www.bexrealty.com/FL/Nokomis/15537-foxtail-lane/home/MFRA4669505",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "address": "355 Eden Drive, Englewood, FL 34223",
+    "price": 752000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2553,
+    "url": "https://2myfloridabroker.realgeeks.com/property/C7527761/",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "address": "1931 Bayshore Drive, Englewood, FL 34223",
+    "price": 1600000,
+    "beds": 4,
+    "baths": 6,
+    "sqft": 4576,
+    "url": "https://www.bexrealty.com/FL/Englewood/1931-bayshore-drive/home/MFRC7517866",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "address": "7890 Sontag Avenue, North Port, FL 34291",
+    "price": 550000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": null,
+    "url": "https://raveis.com/eprop/C7488651/7890-sontag-avenue-north-port-fl-34291",
+    "first_seen": "2026-12-05"
   }
 ]
