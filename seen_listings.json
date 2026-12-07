@@ -6331,5 +6331,14 @@
     "sqft": 2333,
     "url": "https://www.bexrealty.com/FL/Nokomis/620-nasturtium-court/home/MFRA4651556",
     "first_seen": "2026-12-05"
+  },
+  {
+    "address": "10832 Whisk Fern Drive, Venice, FL 34293",
+    "price": 1300000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3079,
+    "url": "https://www.coldwellbanker.com/fl/venice/10832-whisk-fern-dr/lid-P00800000H8WIA3dXfmPvUApBYkgThaSHWh8JzSO",
+    "first_seen": "2026-12-07"
   }
 ]
