@@ -6349,5 +6349,25 @@
     "sqft": 2890,
     "url": "https://www.raveis.com/prop/N6141567/4239-corso-venetia-boulevard-venice-fl-34293",
     "first_seen": "2026-12-08"
+  },
+  {
+    "address": "5731 Zinkle Street, North Port, FL 34291",
+    "price": 418700,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2265,
+    "url": "https://www.bexrealty.com/FL/North-Port/5731-zinkle-street/home/MFRA4695184",
+    "note": "New construction (Adams Homes Plan 2265), listed ~12 days. Port Charlotte Sub 28 area, North Port 34291; drive time to school likely near/slightly over 20 min, uncertain.",
+    "first_seen": "2026-12-09"
+  },
+  {
+    "address": "605 Allora Ave, Nokomis, FL 34275",
+    "price": 489990,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2346,
+    "url": "https://www.davidweekleyhomes.com/new-homes/fl/tampa/venice/vistera-of-venice-garden-series/kingsbridge",
+    "note": "New construction, David Weekley Kingsbridge plan in Vistera of Venice - Garden Series community, Nokomis 34275. Within ~15-20 min of school.",
+    "first_seen": "2026-12-09"
   }
 ]
