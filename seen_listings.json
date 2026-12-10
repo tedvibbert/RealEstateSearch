@@ -6387,5 +6387,55 @@
     "sqft": 2674,
     "url": "https://www.remax.com/fl/venice/home-details/4427-via-del-villetti-dr-venice-fl-34293/13135714652530133045/M00000146/C7489694",
     "first_seen": "2026-12-09"
+  },
+  {
+    "address": "9616 Vibrant Lane, Venice, FL 34292",
+    "price": 525885,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2336,
+    "url": "https://2myfloridabroker.realgeeks.com/property/R4911444/",
+    "first_seen": "2026-12-10",
+    "note": "MLS R4911444, Brighton/Jacaranda community, new construction"
+  },
+  {
+    "address": "104 Park Trace Blvd, Osprey, FL 34229",
+    "price": 595000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2557,
+    "url": "https://www.raveis.com/prop/A4674221/104-park-trace-boulevard-osprey-fl-34229",
+    "first_seen": "2026-12-10",
+    "note": "MLS A4674221, Park Trace Estates; exact list price uncertain, sources show range ~50,000-50,000"
+  },
+  {
+    "address": "819 Shadow Bay Way, Osprey, FL 34229",
+    "price": 639000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2145,
+    "url": "https://www.coldwellbanker.com/fl/osprey/819-shadow-bay-way/lid-P00800000H79ZzO6fCTKtAHfOcT8uqo80sR1XJKQ",
+    "first_seen": "2026-12-10",
+    "note": "MLS N6143162, Rivendell community; status uncertain, one source shows pending at 15,000 - verify before pursuing"
+  },
+  {
+    "address": "403 Longbow Trl, Osprey, FL 34229",
+    "price": 1095000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2770,
+    "url": "https://www.bexrealty.com/FL/Osprey/403-longbow-trail/home/MFRA4672081",
+    "first_seen": "2026-12-10",
+    "note": "MLS A4672081, Pine Ranch, 2-acre lot, built 1978; exact list price uncertain, sources show range ~,095,000-,197,000"
+  },
+  {
+    "address": "2443 Lancaster Lane, North Port, FL 34286",
+    "price": 524800,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2138,
+    "url": "https://www.coldwellbanker.com/fl/north-port/2443-lancaster-ln/lid-P00800000HCQYu7gfUV76xIpyeALGAz2COm2KMAN",
+    "first_seen": "2026-12-10",
+    "note": "MLS C7526980, 2023-built pool home; exact list price uncertain, sources show range ~$474,700-$548,800"
   }
 ]
