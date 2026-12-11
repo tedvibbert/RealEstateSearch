@@ -6497,5 +6497,25 @@
     "url": "https://www.raveis.com/prop/A4673630/12675-richezza-drive-venice-fl-34293",
     "first_seen": "2026-12-11",
     "note": "MLS A4673630, built 2016, recently reduced from ~$510,000; sources show prices ranging $459,999-$524,900, treat price as approximate; no sold/pending signal found"
+  },
+  {
+    "address": "1094 Bradberry Dr, Laurel, FL 34275",
+    "price": null,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3919,
+    "url": "https://www.ratemyagent.com/property/1094-bradberry-dr-laurel-fl-34275-7ogcr",
+    "first_seen": "2026-12-11",
+    "note": "RateMyAgent shows Active/currently for sale; exact list price not found in public snippets, likely well under $2M (last recorded sale 2021 at $465,000); verify price before pursuing"
+  },
+  {
+    "address": "5648 Blue Reef Place, Laurel, FL 34275",
+    "price": null,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3037,
+    "url": "https://www.ratemyagent.com/property/5648-blue-reef-place-laurel-fl-34275-r4324",
+    "first_seen": "2026-12-11",
+    "note": "RateMyAgent shows Active/currently for sale; exact list price not found in public snippets; nearby comps on same street run $625,000-$695,000, so likely well under $2M; verify price before pursuing"
   }
 ]
