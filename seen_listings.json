@@ -6437,5 +6437,15 @@
     "url": "https://www.coldwellbanker.com/fl/north-port/2443-lancaster-ln/lid-P00800000HCQYu7gfUV76xIpyeALGAz2COm2KMAN",
     "first_seen": "2026-12-10",
     "note": "MLS C7526980, 2023-built pool home; exact list price uncertain, sources show range ~$474,700-$548,800"
+  },
+  {
+    "address": "106 Toscavilla Blvd, Nokomis, FL 34275",
+    "price": 998900,
+    "beds": 4,
+    "baths": 5,
+    "sqft": 2611,
+    "url": "https://www.coldwellbanker.com/fl/nokomis/106-toscavilla-blvd/lid-P00800000H5cDqved4yehOEDxOc7CLb7jzjY6N1w",
+    "first_seen": "2026-12-11",
+    "note": "MLS A4680694, built 2024; most recent confirmed status is Active as of Feb 2026 (stale source data), no sold/pending signal found in later searches"
   }
 ]
