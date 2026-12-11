@@ -6447,5 +6447,55 @@
     "url": "https://www.coldwellbanker.com/fl/nokomis/106-toscavilla-blvd/lid-P00800000H5cDqved4yehOEDxOc7CLb7jzjY6N1w",
     "first_seen": "2026-12-11",
     "note": "MLS A4680694, built 2024; most recent confirmed status is Active as of Feb 2026 (stale source data), no sold/pending signal found in later searches"
+  },
+  {
+    "address": "12340 Canavese Lane, Venice, FL 34293",
+    "price": 635000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2035,
+    "url": "https://raveis.com/prop/N6134386/12340-canavese-lane-venice-fl-34293",
+    "first_seen": "2026-12-11",
+    "note": "MLS N6134386, Gran Paradiso, built 2017 (one source says 2024); current active/pending status not independently confirmed, but no sold/pending signal found either"
+  },
+  {
+    "address": "5324 Layton Dr, Venice, FL 34293",
+    "price": 650000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3176,
+    "url": "https://www.remax.com/fl/venice/home-details/5324-layton-dr-venice-fl-34293/5273919854264987057/M00000146/A4611573",
+    "first_seen": "2026-12-11",
+    "note": "MLS A4611573, built 2006, lakefront, Status: Active per RE/MAX and Rocket Homes; one conflicting Bex Realty record shows a 2025 sale for a lower price, likely a stale/mismatched record"
+  },
+  {
+    "address": "20722 Romagna Place, Venice, FL 34293",
+    "price": 450000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2025,
+    "url": "https://www.raveis.com/prop/A4695090/20722-romagna-place-venice-fl-34293",
+    "first_seen": "2026-12-11",
+    "note": "MLS A4695090, Gran Paradiso (also referred to as North Port, same ZIP 34293), built 2014; multiple sources May-July 2026 consistently show Active at $450,000"
+  },
+  {
+    "address": "12736 Richezza Dr, Venice, FL 34293",
+    "price": 470900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2032,
+    "url": "https://www.raveis.com/prop/D6147591/12736-richezza-drive-venice-fl-34293",
+    "first_seen": "2026-12-11",
+    "note": "MLS D6147591, new listing 05/27/2026, RateMyAgent shows currently for sale, no sold/pending signal found"
+  },
+  {
+    "address": "12675 Richezza Dr, Venice, FL 34293",
+    "price": 459999,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2025,
+    "url": "https://www.raveis.com/prop/A4673630/12675-richezza-drive-venice-fl-34293",
+    "first_seen": "2026-12-11",
+    "note": "MLS A4673630, built 2016, recently reduced from ~$510,000; sources show prices ranging $459,999-$524,900, treat price as approximate; no sold/pending signal found"
   }
 ]
