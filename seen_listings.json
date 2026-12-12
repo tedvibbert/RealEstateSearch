@@ -6517,5 +6517,23 @@
     "url": "https://www.ratemyagent.com/property/5648-blue-reef-place-laurel-fl-34275-r4324",
     "first_seen": "2026-12-11",
     "note": "RateMyAgent shows Active/currently for sale; exact list price not found in public snippets; nearby comps on same street run $625,000-$695,000, so likely well under $2M; verify price before pursuing"
+  },
+  {
+    "address": "1085 Mallard Marsh Dr, Osprey, FL 34229",
+    "price": 970000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3011,
+    "url": "https://www.zillow.com/homedetails/1085-Mallard-Marsh-Dr-Osprey-FL-34229/50559881_zpid/",
+    "first_seen": "2026-12-12"
+  },
+  {
+    "address": "4458 Windsong Avenue, North Port, FL 34287",
+    "price": 340000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": null,
+    "url": "https://www.coldwellbankerhomes.com/fl/north-port/4458-windsong-ave/pid_71790114/",
+    "first_seen": "2026-12-12"
   }
 ]
