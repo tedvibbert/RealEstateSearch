@@ -6535,5 +6535,14 @@
     "sqft": null,
     "url": "https://www.coldwellbankerhomes.com/fl/north-port/4458-windsong-ave/pid_71790114/",
     "first_seen": "2026-12-12"
+  },
+  {
+    "address": "1417 Landview Ln, Osprey, FL 34229",
+    "price": 1349999,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3255,
+    "url": "https://mybrokerone.com/homedetails/single-family-residence-1417-landview-osprey-fl-34229-A4705553",
+    "first_seen": "2026-12-12"
   }
 ]
