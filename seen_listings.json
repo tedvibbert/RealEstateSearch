@@ -6544,5 +6544,32 @@
     "sqft": 3255,
     "url": "https://mybrokerone.com/homedetails/single-family-residence-1417-landview-osprey-fl-34229-A4705553",
     "first_seen": "2026-12-12"
+  },
+  {
+    "address": "9150 Deer Ct, Venice, FL 34293",
+    "price": 1590000,
+    "beds": 4,
+    "baths": 4.5,
+    "sqft": 4851,
+    "url": "https://movewithmomentum.com/listings/idx-stellar/9150-deer-court-venice",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "address": "312 Yacht Harbor Dr, Osprey, FL 34229",
+    "price": 1995000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 2572,
+    "url": "https://www.raveis.com/eprop/A4667293/312-yacht-harbor-drive-osprey-fl-34229",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "address": "4844 Flint Dr, North Port, FL 34288",
+    "price": 329900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1810,
+    "url": "https://www.coldwellbanker.com/fl/north-port/4844-flint-dr/lid-P00800000HDmkZ5yK0mLYUnT9fzhqXUnKcL4JZQr",
+    "first_seen": "2026-12-13"
   }
 ]
