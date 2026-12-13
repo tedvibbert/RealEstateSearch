@@ -6571,5 +6571,23 @@
     "sqft": 1810,
     "url": "https://www.coldwellbanker.com/fl/north-port/4844-flint-dr/lid-P00800000HDmkZ5yK0mLYUnT9fzhqXUnKcL4JZQr",
     "first_seen": "2026-12-13"
+  },
+  {
+    "address": "605 Cornwell On The Gulf, Venice, FL 34285",
+    "price": 1695000,
+    "beds": 6,
+    "baths": 4,
+    "sqft": 4112,
+    "url": "https://www.raveis.com/eprop/N6142265/605-cornwell-on-the-gulf-venice-fl-34285",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "address": "20710 Saluti Pl, Venice, FL 34293",
+    "price": 699000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2251,
+    "url": "https://raveis.com/prop/A4637723/20710-saluti-pl-venice-fl-34293",
+    "first_seen": "2026-12-13"
   }
 ]
