@@ -6589,5 +6589,75 @@
     "sqft": 2251,
     "url": "https://raveis.com/prop/A4637723/20710-saluti-pl-venice-fl-34293",
     "first_seen": "2026-12-13"
+  },
+  {
+    "address": "19912 Bridgetown Loop, Venice, FL 34293",
+    "price": 840000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3128,
+    "url": "https://www.homesbymarco.com/properties/19912-bridgetown-loop-venice-fl-34293/4703551",
+    "first_seen": "2026-12-14",
+    "status_note": "sold ~5/1/2026 - no longer active"
+  },
+  {
+    "address": "2110 Calusa Lakes Blvd, Nokomis, FL 34275",
+    "price": 685000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2572,
+    "url": "https://raveis.com/property/flyer/18620703",
+    "first_seen": "2026-12-14",
+    "status_note": "conflicting sources show sold/under contract - not confirmed active"
+  },
+  {
+    "address": "140 Sugar Mill Drive, Osprey, FL 34229",
+    "price": 1970000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3286,
+    "url": "https://www.raveis.com/eprop/A4684805/140-sugar-mill-drive-osprey-fl-34229",
+    "first_seen": "2026-12-14",
+    "status_note": "sold 6/16/2026 for $1,325,000 - no longer active"
+  },
+  {
+    "address": "4348 Balsey St, North Port, FL 34286",
+    "price": 354900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 1754,
+    "url": "https://www.coldwellbankerhomes.com/fl/north-port/4348-balsey-st/pid_66420420/",
+    "first_seen": "2026-12-14",
+    "status_note": "sold 4/13/2026 for $350,000 - no longer active"
+  },
+  {
+    "address": "24193 Gallberry Drive, Venice, FL 34293",
+    "price": 885000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 2873,
+    "url": "https://raveis.com/prop/N6138305/24193-gallberry-drive-venice-fl-34293",
+    "first_seen": "2026-12-14",
+    "status_note": "sold 8/4/2025 for $850,000 - no longer active"
+  },
+  {
+    "address": "260 Corsano Drive, Nokomis, FL 34275",
+    "price": 695000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3040,
+    "url": "https://www.zillow.com/homedetails/260-Corsano-Dr-Nokomis-FL-34275/333779098_zpid",
+    "first_seen": "2026-12-14",
+    "status_note": "sold 12/29/2025 for $675,000 - no longer active"
+  },
+  {
+    "address": "325 Sunrise Drive, Nokomis, FL 34275",
+    "price": 3850000,
+    "beds": 4,
+    "baths": 5,
+    "sqft": 3998,
+    "url": "https://www.bexrealty.com/FL/Nokomis/325-sunrise-drive/home/MFRA4664568",
+    "first_seen": "2026-12-14",
+    "status_note": "pre-construction home listing is $3.85M (over budget); a separate vacant-lot listing at same address ($1,650,000) is land-only - excluded either way"
   }
 ]
