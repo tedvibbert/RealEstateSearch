@@ -6659,5 +6659,14 @@
     "url": "https://www.bexrealty.com/FL/Nokomis/325-sunrise-drive/home/MFRA4664568",
     "first_seen": "2026-12-14",
     "status_note": "pre-construction home listing is $3.85M (over budget); a separate vacant-lot listing at same address ($1,650,000) is land-only - excluded either way"
+  },
+  {
+    "address": "18472 Vista Park Terrace, Venice, FL 34293",
+    "price": 739849,
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2867,
+    "url": "https://hallamekteam.evrealestate.com/listing-detail/1155258922/18472_VISTA_PARK_TER-Venice-FL",
+    "first_seen": "2026-12-14"
   }
 ]
