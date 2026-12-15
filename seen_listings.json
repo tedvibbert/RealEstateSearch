@@ -6677,5 +6677,41 @@
     "sqft": 2242,
     "url": "https://www.raveis.com/property/flyer/21295545",
     "first_seen": "2026-12-15"
+  },
+  {
+    "address": "426 Sun Chaser Drive, Nokomis, FL 34275",
+    "price": 599900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2262,
+    "url": "https://www.zillow.com/homedetails/426-Sun-Chaser-Dr-Nokomis-FL-34275/447684331_zpid/",
+    "first_seen": "2026-12-15"
+  },
+  {
+    "address": "4175 Polynesia Road, North Port, FL 34288",
+    "price": 359900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2092,
+    "url": "https://www.bhgre.com/home/detail/fl/north-port/4175-polynesia-rd/lid-P00800000HCmss1l4XGyVLJhvAfoeUiRwtGwzfem",
+    "first_seen": "2026-12-15"
+  },
+  {
+    "address": "2560 S Biscayne Drive, North Port, FL 34287",
+    "price": 369999,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1810,
+    "url": "https://www.raveis.com/prop/TB8397667/2560-s-biscayne-drive-north-port-fl-34287",
+    "first_seen": "2026-12-15"
+  },
+  {
+    "address": "5800 Shaffer Avenue, North Port, FL 34291",
+    "price": 396300,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2265,
+    "url": "https://century21cariotirealestate.com/fl/north-port/port-charlotte-sub-18/5800-shaffer-avenue/a4690152/",
+    "first_seen": "2026-12-15"
   }
 ]
