@@ -6713,5 +6713,25 @@
     "sqft": 2265,
     "url": "https://century21cariotirealestate.com/fl/north-port/port-charlotte-sub-18/5800-shaffer-avenue/a4690152/",
     "first_seen": "2026-12-15"
+  },
+  {
+    "address": "1490 Fundy Road, Venice, FL 34293",
+    "price": 475000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1672,
+    "url": "https://www.century21.com/homes/detail/fl/venice/1490-fundy-rd/lid-P00800000GsWZbE1F8y8kFHxFvSvLJDsds1hpAoI",
+    "first_seen": "2026-12-16",
+    "note": "MLS O6266514, South Venice, built 1978; confirmed active, no HOA area"
+  },
+  {
+    "address": "1741 Lugano Circle, Nokomis, FL 34275",
+    "price": 949999,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2195,
+    "url": "https://www.raveis.com/prop/R4911305/1741-lugano-circle-nokomis-fl-34275",
+    "first_seen": "2026-12-16",
+    "note": "M/I Homes 'Calusa' model home, Cassata Lakes community, model leaseback opportunity; sources show conflicting prices ($949,999-$991,990) and MLS numbers (R4908969/R4911305) - verify current price before pursuing"
   }
 ]
