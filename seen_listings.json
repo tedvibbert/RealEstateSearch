@@ -6761,5 +6761,14 @@
     "sqft": 2038,
     "url": "https://www.floridaneighborhoodrealty.com/property/N6146362/",
     "first_seen": "2026-12-18"
+  },
+  {
+    "address": "25103 Spartina Drive, Venice, FL 34293",
+    "price": 725000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2242,
+    "url": "https://windermere.homefront.com/homes/fl/venice/property/25103-spartina-drive-cb10e77e-39e2-3d3f-b7ca-90b91c9212c2",
+    "first_seen": "2026-12-18"
   }
 ]
