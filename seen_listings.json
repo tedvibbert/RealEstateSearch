@@ -6742,5 +6742,24 @@
     "sqft": 2537,
     "url": "https://www.coldwellbanker.com/fl/venice/13430-bastiano-st/lid-P00800000H4pzrOUDio4qpxhdZeJlAx5G4apn9cE",
     "first_seen": "2026-12-17"
+  },
+  {
+    "address": "1184 Kenisco Rd, Venice, FL 34293",
+    "price": 425000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2263,
+    "url": "https://www.coldwellbanker.com/fl/venice/1184-kenisco-rd/lid-P00800000HK1XpTckUB8aIMNuyhIhhzWcrIOyVux",
+    "first_seen": "2026-12-18",
+    "note": "Price conflicting across sources (25,000-35,000); most recent-dated source (Coldwell Banker, updated 2026-11-10) shows 25,000 under MLS N6146372, an earlier listing (MLS A4691904, May 2026) showed 35,000. Verify current price before pursuing."
+  },
+  {
+    "address": "20846 Fetterbush Pl, Venice, FL 34293",
+    "price": 419900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2038,
+    "url": "https://www.floridaneighborhoodrealty.com/property/N6146362/",
+    "first_seen": "2026-12-18"
   }
 ]
