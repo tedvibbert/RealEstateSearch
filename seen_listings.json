@@ -6797,5 +6797,74 @@
     "sqft": null,
     "url": "https://www.bexrealty.com/FL/Venice/18035-home-run-drive/home/MFRA4687448",
     "first_seen": "2026-12-21"
+  },
+  {
+    "address": "13856 Rinuccio Street, Venice, FL 34293",
+    "price": 600000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2178,
+    "url": "https://www.raveis.com/prop/N6141979/13856-rinuccio-street-venice-fl-34293",
+    "first_seen": "2026-12-21",
+    "status_note": "sold 3/2/2026 for $570,000 - no longer active"
+  },
+  {
+    "address": "20745 Granlago Drive, Venice, FL 34293",
+    "price": 589900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2243,
+    "url": "https://www.century21.com/homes/detail/fl/venice/20745-granlago-dr/lid-P00800000HC1heByajYbSllJenINC4iaYQGzRWmr",
+    "first_seen": "2026-12-21"
+  },
+  {
+    "address": "11639 Tapestry Lane, Venice, FL 34293",
+    "price": 789000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2422,
+    "url": "https://www.bhgre.com/home/detail/fl/venice/11639-tapestry-ln/lid-P00800000HC0uDL4WgkjjgGAnL26F4VIHLnbusHA",
+    "first_seen": "2026-12-21",
+    "status_note": "reported sold 7/27/2026 for $779,000 - no longer active"
+  },
+  {
+    "address": "2216 Weaver Bird Lane, Venice, FL 34292",
+    "price": 525000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2207,
+    "url": "https://www.raveis.com/prop/A4562856/2216-weaver-bird-lane-venice-fl-34292",
+    "first_seen": "2026-12-21",
+    "note": "listing date snapshot unclear; verify still active"
+  },
+  {
+    "address": "12390 Cinqueterre Drive, Venice, FL 34293",
+    "price": 448500,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2035,
+    "url": "https://www.homesbymarco.com/properties/12390-cinqueterre-dr-venice-fl-34293/3904338",
+    "first_seen": "2026-12-21",
+    "note": "listing data from ~June 2026; verify still active"
+  },
+  {
+    "address": "296 Maraviya Boulevard, Nokomis, FL 34275",
+    "price": 1750000,
+    "beds": 3,
+    "baths": 3,
+    "sqft": 3724,
+    "url": "https://www.raveis.com/property/flyer/21682902",
+    "first_seen": "2026-12-21",
+    "note": "only 3 beds, below minimum; also reported pending/under contract as of ~5/2026"
+  },
+  {
+    "address": "1521 Lugano Circle, Nokomis, FL 34275",
+    "price": 899999,
+    "beds": 5,
+    "baths": 4,
+    "sqft": 3838,
+    "url": "https://www.raveis.com/prop/R4911064/1521-lugano-circle-nokomis-fl-34275",
+    "first_seen": "2026-12-21",
+    "note": "new construction (M/I Homes); reported Pending as of 5/26/2026 - excluded pending verification of active status"
   }
 ]
