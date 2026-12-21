@@ -6779,5 +6779,23 @@
     "sqft": 2369,
     "url": "https://www.raveis.com/property/flyer/21415064",
     "first_seen": "2026-12-20"
+  },
+  {
+    "address": "18185 Home Run Dr, Venice, FL 34293",
+    "price": 1459369,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2932,
+    "url": "https://www.raveis.com/eprop/A4687926/18185-home-run-drive-venice-fl-34293",
+    "first_seen": "2026-12-21"
+  },
+  {
+    "address": "18035 Home Run Dr, Venice, FL 34293",
+    "price": 1575000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": null,
+    "url": "https://www.bexrealty.com/FL/Venice/18035-home-run-drive/home/MFRA4687448",
+    "first_seen": "2026-12-21"
   }
 ]
