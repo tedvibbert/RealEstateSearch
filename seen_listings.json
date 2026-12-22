@@ -6866,5 +6866,25 @@
     "url": "https://www.raveis.com/prop/R4911064/1521-lugano-circle-nokomis-fl-34275",
     "first_seen": "2026-12-21",
     "note": "new construction (M/I Homes); reported Pending as of 5/26/2026 - excluded pending verification of active status"
+  },
+  {
+    "address": "2643 Orchard Circle, North Port, FL 34288",
+    "price": 385000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1791,
+    "url": "https://century21cariotirealestate.com/fl/north-port/port-charlotte-sub-51/2643-orchard-circle/a4696932/",
+    "first_seen": "2026-12-22",
+    "note": "new construction (built 2024); price reported as $385,000-$395,000 across sources, listed as active/available immediately; ~34288 zip is on the outer edge of the 20-min radius from the school, drive time uncertain"
+  },
+  {
+    "address": "5179 Arley Ct, North Port, FL 34288",
+    "price": 395000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2092,
+    "url": "https://www.zillow.com/homedetails/5179-Arley-Ct-North-Port-FL-34288/99770575_zpid",
+    "first_seen": "2026-12-22",
+    "note": "new construction (built 2025); price reported $393,800-$398,000 across sources, appears active (price cut, no sold record found); ~34288 zip is on the outer edge of the 20-min radius from the school, drive time uncertain"
   }
 ]
