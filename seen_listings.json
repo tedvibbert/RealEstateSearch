@@ -6886,5 +6886,32 @@
     "url": "https://www.zillow.com/homedetails/5179-Arley-Ct-North-Port-FL-34288/99770575_zpid",
     "first_seen": "2026-12-22",
     "note": "new construction (built 2025); price reported $393,800-$398,000 across sources, appears active (price cut, no sold record found); ~34288 zip is on the outer edge of the 20-min radius from the school, drive time uncertain"
+  },
+  {
+    "address": "609 Laguna Dr, Venice, FL 34285",
+    "price": 1300000,
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3980,
+    "url": "https://www.raveis.com/eprop/A4694398/609-laguna-drive-venice-fl-34285",
+    "first_seen": "2026-12-23"
+  },
+  {
+    "address": "5291 White Ibis Drive, North Port, FL 34287",
+    "price": 749999,
+    "beds": 6,
+    "baths": 4,
+    "sqft": 3356,
+    "url": "https://www.raveis.com/prop/A4692714/5291-white-ibis-drive-north-port-fl-34287",
+    "first_seen": "2026-12-23"
+  },
+  {
+    "address": "4424 Conchfish Lane, Osprey, FL 34229",
+    "price": 585000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2370,
+    "url": "https://www.raveis.com/prop/A4691622/4424-conchfish-lane-osprey-fl-34229",
+    "first_seen": "2026-12-23"
   }
 ]
