@@ -6922,5 +6922,14 @@
     "sqft": 3000,
     "url": "https://www.bexrealty.com/FL/North-Port/6296-hornbuckle-boulevard/home/MFRA4699861",
     "first_seen": "2026-12-23"
+  },
+  {
+    "address": "9544 Vibrant Lane, Venice, FL 34292",
+    "price": 812310,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2384,
+    "url": "https://www.bexrealty.com/FL/Venice/9544-vibrant-lane/home/MFRO6300085",
+    "first_seen": "2026-12-24"
   }
 ]
