@@ -6950,5 +6950,25 @@
     "url": "https://www.55places.com/property/21277-holmes-cir-venice-fl-34293-ffpid_43592961",
     "first_seen": "2026-12-27",
     "note": "In Wellen Park/Grand Palm area. Marked New as of ~Dec 13 2026 MLS GRID snapshot. Price conflicting across sources: one 55places snapshot showed $899,900/2902sqft for the same address - could not confirm exact current price or MLS status via available search tools (no MLS#, no direct site fetch). Verify current price/status before relying."
+  },
+  {
+    "address": "17200 Moonflower Dr, Venice, FL 34293",
+    "price": 450000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2032,
+    "url": "https://lennar.com/new-homes/florida/sarasota-manatee/venice/lakespur-at-wellen-park/trevi/23402600255",
+    "first_seen": "2026-12-27",
+    "note": "Price approximate; Lennar builder page did not show an exact list price (Trevi plan, move-in ready)"
+  },
+  {
+    "address": "10891 Pinot Dr, Venice, FL 34293",
+    "price": 450000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2032,
+    "url": "https://lennar.com/new-homes/florida/sarasota-manatee/venice/antigua-at-wellen-park/trevi/6588600064",
+    "first_seen": "2026-12-27",
+    "note": "Price approximate; Lennar builder page did not show an exact list price (Trevi plan, move-in ready)"
   }
 ]
