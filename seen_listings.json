@@ -6980,5 +6980,145 @@
     "url": "https://www.bexrealty.com/FL/Venice/12842-pinnacle-lane/home/MFRN6143717",
     "first_seen": "2026-12-28",
     "note": "New listing dated 05/08/2026 in the Solstice community; built 2023, pool, 3-car garage. No sale record found as of this run."
+  },
+  {
+    "address": "3674 Roslyn Road, Venice, FL 34293",
+    "price": 1575000,
+    "beds": 4,
+    "baths": 4.5,
+    "sqft": 4512,
+    "url": "https://www.bexrealty.com/FL/Venice/3674-roslyn-road/home/MFRN6139940",
+    "first_seen": "2026-12-29",
+    "status_note": "sold ~04/20/2026 at $1,575,000 - no longer active"
+  },
+  {
+    "address": "700 N River Road, Venice, FL 34293",
+    "price": 1400000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3542,
+    "url": "https://www.zillow.com/homedetails/700-N-River-Rd-Venice-FL-34293/66751625_zpid",
+    "first_seen": "2026-12-29",
+    "status_note": "sold 07/08/2025 at $1,400,000 - no longer active"
+  },
+  {
+    "address": "1335 Tuscany Blvd, Venice, FL 34292",
+    "price": 700000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2467,
+    "url": "https://www.ratemyagent.com/property/1335-tuscany-boulevard-venice-fl-34292-mav19",
+    "first_seen": "2026-12-29",
+    "status_note": "sold ~09/24/2025 at $700,000 - no longer active"
+  },
+  {
+    "address": "987 Chickadee Dr, Venice, FL 34285",
+    "price": 649000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3003,
+    "url": "https://www.trulia.com/home/987-chickadee-dr-venice-fl-34285",
+    "first_seen": "2026-12-29",
+    "status_note": "sold 10/20/2025 at $649,000 - no longer active; Pelican Pointe"
+  },
+  {
+    "address": "918 Chickadee Dr, Venice, FL 34285",
+    "price": 675000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2613,
+    "url": "https://www.bexrealty.com/FL/Venice/918-chickadee-drive/home/MFRN6142630",
+    "first_seen": "2026-12-29",
+    "status_note": "sold 03/31/2026 at $675,000 - no longer active; Pelican Pointe"
+  },
+  {
+    "address": "945 Chickadee Dr, Venice, FL 34285",
+    "price": 650000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": null,
+    "url": "https://www.zillow.com/homedetails/945-Chickadee-Dr-Venice-FL-34285/54265758_zpid",
+    "first_seen": "2026-12-29",
+    "status_note": "appears sold ~08/28/2025 at $650,000 (some stale sources still show pending/active) - verify before pursuing; Pelican Pointe"
+  },
+  {
+    "address": "958 Chickadee Dr, Venice, FL 34285",
+    "price": 799000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2515,
+    "url": "https://tomo.com/property/958-chickadee-dr-venice-fl-34285/id-hk68fh3d6n",
+    "first_seen": "2026-12-29",
+    "status_note": "MLS A4638308; some sources show Active but all dated data traces to Feb 2025 - status/price unverifiable as current, verify before pursuing; Pelican Pointe"
+  },
+  {
+    "address": "17535 Glistening Ct, Venice, FL 34293",
+    "price": 1012500,
+    "beds": 4,
+    "baths": null,
+    "sqft": null,
+    "url": "https://www.zillow.com/homedetails/17535-Glistening-Ct-Venice-FL-34293/442451321_zpid",
+    "first_seen": "2026-12-29",
+    "status_note": "sold 06/20/2025 at $1,012,500 (new construction, Wellen Park) - no longer active"
+  },
+  {
+    "address": "3181 Fallow Rd, Venice, FL 34293",
+    "price": 395000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1911,
+    "url": "https://www.trulia.com/home/3181-fallow-rd-venice-fl-34293-47572965",
+    "first_seen": "2026-12-29",
+    "status_note": "sold ~02/27/2026 at $395,000 - no longer active"
+  },
+  {
+    "address": "15324 Shady Palms Ln, Nokomis, FL 34275",
+    "price": 673000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3492,
+    "url": "https://www.century21.com/homes/detail/fl/nokomis/15324-shady-palms-ln/lid-P00800000GwUWRHENL5dlmLiX9lXzChsYzXg7xtM",
+    "first_seen": "2026-12-29",
+    "status_note": "sold ~02/17/2026 at $673,000 - no longer active"
+  },
+  {
+    "address": "691 Eagle Watch Ln, Osprey, FL 34229",
+    "price": 3650000,
+    "beds": 4,
+    "baths": 7,
+    "sqft": 6705,
+    "url": "https://www.bexrealty.com/FL/Osprey/691-eagle-watch-lane/home/MFRA4668477",
+    "first_seen": "2026-12-29",
+    "status_note": "sold ~04/06/2026 at $3,650,000 - exceeds $2M budget and no longer active; Oaks Club"
+  },
+  {
+    "address": "1801 Highland Rd, Osprey, FL 34229",
+    "price": 299900,
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1165,
+    "url": "https://www.bexrealty.com/FL/Osprey/1801-highland-road/townhouse/MFRN6140508",
+    "first_seen": "2026-12-29",
+    "status_note": "townhouse, only 2 beds - does not meet 4-bedroom minimum"
+  },
+  {
+    "address": "678 Faith Ave, Osprey, FL 34229",
+    "price": 749000,
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2583,
+    "url": "https://www.bexrealty.com/FL/Osprey/678-faith-avenue/home/MFRA4674865",
+    "first_seen": "2026-12-29",
+    "status_note": "only 3 beds - does not meet 4-bedroom minimum; status also showed under contract"
+  },
+  {
+    "address": "4374 Natale Drive, Venice, FL 34293",
+    "price": 695000,
+    "beds": 4,
+    "baths": 4,
+    "sqft": 2818,
+    "url": "https://www.bexrealty.com/FL/Venice/4374-natale-drive/home/MFRN6144016",
+    "first_seen": "2026-12-29",
+    "status_note": "sold 06/17/2026 at $695,000 - no longer active; Venetia Ph 3"
   }
 ]
