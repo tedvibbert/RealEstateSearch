@@ -7147,5 +7147,115 @@
     "sqft": 2912,
     "url": "https://www.bexrealty.com/FL/Venice/4364-corso-venetia-boulevard/home/MFRN6145187",
     "first_seen": "2026-12-31"
+  },
+  {
+    "address": "202 Laurel Oaks Rd, Nokomis, FL 34275",
+    "price": 2200000,
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3774,
+    "url": "https://www.zillow.com/homedetails/202-Laurel-Oaks-Rd-Nokomis-FL-34275/47549556_zpid",
+    "first_seen": "2026-12-31",
+    "status_note": "active but list price $2.2M (reduced from $2.4M) - exceeds $2,000,000 cap, excluded"
+  },
+  {
+    "address": "506 S Casey Key Rd, Nokomis, FL 34275",
+    "price": 6995000,
+    "beds": 4,
+    "baths": null,
+    "sqft": null,
+    "url": null,
+    "first_seen": "2026-12-31",
+    "status_note": "price far exceeds $2,000,000 cap, excluded"
+  },
+  {
+    "address": "1602 Southbay Dr, Osprey, FL 34229",
+    "price": 974900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2980,
+    "url": "https://www.raveis.com/prop/A4665288/1602-southbay-drive-osprey-fl-34229",
+    "first_seen": "2026-12-31",
+    "status_note": "MLS A4665288 - most sources show Pending/Under Contract as of early 2026, not active; excluded"
+  },
+  {
+    "address": "1010 Acadia Rd, Venice, FL 34293",
+    "price": 525000,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1958,
+    "url": "https://www.bexrealty.com/FL/Venice/1010-acadia-road/home/MFRA4675395",
+    "first_seen": "2026-12-31",
+    "status_note": "sold 12/16/2025 for $525,000 - no longer active"
+  },
+  {
+    "address": "350 Bucknell Rd, Venice, FL 34293",
+    "price": 405000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1599,
+    "url": "https://www.bexrealty.com/FL/Venice/350-bucknell-road/home/MFRA4657107",
+    "first_seen": "2026-12-31",
+    "status_note": "sold ~01/12/2026 for $405,000 - no longer active"
+  },
+  {
+    "address": "5440 Waterview Dr, North Port, FL 34291",
+    "price": 678000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2928,
+    "url": "https://www.raveis.com/prop/N6143572/5440-waterview-drive-north-port-fl-34291",
+    "first_seen": "2026-12-31",
+    "status_note": "sold ~06/15/2026 - no longer active"
+  },
+  {
+    "address": "380 Holly Rd, Venice, FL 34293",
+    "price": 539000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1826,
+    "url": "https://www.zillow.com/homedetails/380-Holly-Rd-Venice-FL-34293/2061856437_zpid",
+    "first_seen": "2026-12-31",
+    "status_note": "status uncertain - one source showed Under Contract as of 04/27/2026, likely sold by now; excluded pending verification"
+  },
+  {
+    "address": "5428 Royal Poinciana Way, North Port, FL 34291",
+    "price": 684900,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2538,
+    "url": "https://raveis.com/prop/A4616544/5428-royal-poinciana-way-north-port-fl-34291",
+    "first_seen": "2026-12-31",
+    "status_note": "data stale (most recent confirmed update ~04/2025), current active status unverified; excluded pending verification"
+  },
+  {
+    "address": "13240 Amerigo Ln, Venice, FL 34293",
+    "price": 696000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2254,
+    "url": "https://compass.com/listing/13240-amerigo-lane-venice-fl-34293/1706088676439249937",
+    "first_seen": "2026-12-31",
+    "status_note": "data stale (listing update dated 12/16/2024), current active status unverified; excluded pending verification"
+  },
+  {
+    "address": "521 Pennyroyal Place, Venice, FL 34293",
+    "price": 550000,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2260,
+    "url": "https://www.raveis.com/raveis/N6136329/521-pennyroyal-place-venice-fl-34293",
+    "first_seen": "2026-12-31",
+    "status_note": "sold 11/20/2025 for $550,000 - no longer active"
+  },
+  {
+    "address": "1048 Bradberry Dr, Nokomis, FL 34275",
+    "price": 769000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": null,
+    "url": null,
+    "first_seen": "2026-12-31",
+    "status_note": "search snippet showed $769,000 active but prior verified record shows sold 05/08/2026 for $615,000; likely stale cache, treat as not active pending verification"
   }
 ]
