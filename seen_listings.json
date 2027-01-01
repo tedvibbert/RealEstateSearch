@@ -7257,5 +7257,14 @@
     "url": null,
     "first_seen": "2026-12-31",
     "status_note": "search snippet showed $769,000 active but prior verified record shows sold 05/08/2026 for $615,000; likely stale cache, treat as not active pending verification"
+  },
+  {
+    "address": "2596 Buckthorn Loop, North Port, FL 34289",
+    "price": 549900,
+    "beds": 5,
+    "baths": 4.5,
+    "sqft": 3415,
+    "url": "https://www.raveis.com/prop/C7527435/2596-buckthorn-loop-north-port-fl-34289",
+    "first_seen": "2027-01-01"
   }
 ]
