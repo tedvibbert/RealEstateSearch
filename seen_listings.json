@@ -7266,5 +7266,35 @@
     "sqft": 3415,
     "url": "https://www.raveis.com/prop/C7527435/2596-buckthorn-loop-north-port-fl-34289",
     "first_seen": "2027-01-01"
+  },
+  {
+    "address": "19030 Wisdom Lane, Venice, FL 34293",
+    "price": 699000,
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2378,
+    "url": "https://www.raveis.com/prop/A4689007/19030-wisdom-lane-venice-fl-34293",
+    "first_seen": "2027-01-01",
+    "note": "Toll Brothers new construction, Oakbend at Wellen Park. Price history shows reductions through 5/6/2026 to 99,000; no sale/pending found in search, but most recent confirmed data is from May 2026 -- verify current status before relying on it."
+  },
+  {
+    "address": "18448 Vista Park Terrace, Venice, FL 34293",
+    "price": 755750,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2606,
+    "url": "https://www.raveis.com/prop/TB8474893/18448-vista-park-terrace-venice-fl-34293",
+    "first_seen": "2027-01-01",
+    "note": "Sunstone Lakeside at Wellen Park, built 2025. Price reduced to $755,750 as of 3/9/2026; no sale/pending found in search, but most recent confirmed data is from March 2026 -- verify current status before relying on it."
+  },
+  {
+    "address": "5371 Layton Drive, Venice, FL 34293",
+    "price": 479500,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2657,
+    "url": "https://www.raveis.com/prop/A4679501/5371-layton-drive-venice-fl-34293",
+    "first_seen": "2027-01-01",
+    "note": "Ventura Village (gated), built 2010, lot ~9,589 sqft. Price history down to $479,500 as of 4/17/2026; no sale/pending found in search, but most recent confirmed data is from May 2026 -- verify current status before relying on it."
   }
 ]
